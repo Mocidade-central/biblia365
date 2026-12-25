@@ -1,0 +1,24 @@
+{
+  "name": "Bíblia 365 — Jovens 2027",
+  "short_name": "Bíblia 365",
+  "description": "Plano anual de leitura, anotações particulares e mural de dúvidas.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#2563eb",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "icone-180.png.jpeg",
+      "sizes": "180x180",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "icone-512.png.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
